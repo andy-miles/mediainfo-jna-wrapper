@@ -30,7 +30,7 @@
 
     <groupId>com.amilesend</groupId>
     <artifactId>mediainfo-jna</artifactId>
-    <version>26.12-1.0</version>
+    <version>26.12-1.0.1-SNAPSHOT</version>
     <packaging>pom</packaging>
 
     <name>mediainfo-jna</name>
